@@ -1,6 +1,6 @@
 # CIFAR-10: MLPs, CNNs, Regularization, and Augmentation
 
-Experiments for a machine-learning course project on how neural-network architecture and training choices affect image classification, generalization, and interpretability. The project uses the CIFAR-10 dataset: 60,000 color images across 10 classes (50,000 training and 10,000 test images).
+Experiments for a machine-learning course on how neural-network architecture and training choices affect image classification, generalization, and interpretability. The project uses the CIFAR-10 dataset: 60,000 color images across 10 classes (50,000 training and 10,000 test images).
 
 ## Repository contents
 
