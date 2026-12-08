@@ -2,6 +2,21 @@
 
 Experiments for a machine-learning course project on how neural-network architecture and training choices affect image classification, generalization, and interpretability. The project uses the CIFAR-10 dataset: 60,000 color images across 10 classes (50,000 training and 10,000 test images).
 
+## Repository contents
+
+```text
+.
+├── commons.py                     # Shared models, data loading, and training helpers
+├── task_1_mlp_vs_cnn.py            # Cross-validation and MLP/CNN comparison
+├── task_2_overfitting.py           # Overfitting and regularization experiment
+├── task_3_augmentation.py          # Augmentation experiment and confusion matrices
+├── task_4_hybrid.py                # Hybrid model and comparison
+├── models/                         # Saved model state dictionaries
+└── results/                        # JSON metrics and generated figures
+```
+
+CIFAR-10 is not tracked in this repository. Download it from the [official CIFAR-10 page](https://cave.cs.toronto.edu/kriz/cifar.html), or let the scripts download it through `torchvision` on first run.
+
 ## Results at a glance
 
 | Experiment | Model / setup | Test accuracy | Key finding |
@@ -51,21 +66,6 @@ The hybrid model has parallel branches: a CNN extracts local spatial features, w
 
 <img src="results/task4_comparison.png" alt="Task 4 model comparison" width="700">
 
-## Repository contents
-
-```text
-.
-├── commons.py                     # Shared models, data loading, and training helpers
-├── task_1_mlp_vs_cnn.py            # Cross-validation and MLP/CNN comparison
-├── task_2_overfitting.py           # Overfitting and regularization experiment
-├── task_3_augmentation.py          # Augmentation experiment and confusion matrices
-├── task_4_hybrid.py                # Hybrid model and comparison
-├── models/                         # Saved model state dictionaries
-└── results/                        # JSON metrics and generated figures
-```
-
-The assignment PDF, written report, and `task1.ipynb` are intentionally not included. The downloaded CIFAR-10 dataset, virtual environment, and Python cache are also excluded from version control.
-
 ## Setup
 
 Use Python with `pip`. From the project directory, create and activate a virtual environment, then install the dependencies:
@@ -76,6 +76,8 @@ python -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install torch torchvision numpy scikit-learn matplotlib
 ```
+
+The `.venv` folder is local to your machine and is ignored by Git; recreate it with the commands above.
 
 PyTorch automatically uses CUDA when available; otherwise, the scripts run on CPU. Training—especially the cross-validation search and larger CNN runs—can take a while.
 
