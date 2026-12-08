@@ -25,31 +25,31 @@ A 3-fold cross-validation search compares four MLP configurations and four CNN c
 
 The CNN uses fewer trainable parameters (1.42M vs. 1.71M) and less static parameter memory (5.43 MB vs. 6.51 MB), but takes longer per epoch in the recorded CPU runs. First-layer visualizations contrast the MLP’s full-image weights with the CNN’s local 3×3 filters.
 
-![Task 1 training curves](results/task1_learning_curves.png)
+<img src="results/task1_learning_curves.png" alt="Task 1 training curves" width="700">
 
-![Task 1 first-layer weights](results/task1_weights.png)
+<img src="results/task1_weights.png" alt="Task 1 first-layer weights" width="700">
 
 ### Task 2 — Overfitting and regularization
 
 A larger CNN (3,984,074 parameters) is trained for 15 epochs. The overfitting detector marks onset when validation loss rises more than 0.05 above its previous minimum and the train–validation accuracy gap exceeds 0.10. By this rule, onset occurs at epoch 6 without regularization, epoch 9 with dropout, and epoch 8 with weight decay. Dropout gives the highest test accuracy in this run; weight decay gives the lowest final validation loss.
 
-![Task 2 regularization comparison](results/task2_overfitting_comparison.png)
+<img src="results/task2_overfitting_comparison.png" alt="Task 2 regularization comparison" width="700">
 
 ### Task 3 — Data augmentation
 
 The Task 1 CNN is compared without augmentation and with two augmentation policies. Natural augmentations (random crop, rotation, resized crop, and horizontal flip) reach 78.34%, compared with 76.83% for the unaugmented baseline. Adding vertical flips lowers accuracy to 68.82%. The saved confusion matrices compare class-level recall for the baseline and natural-augmentation models.
 
-![Task 3 augmentation examples](results/task3_augmentation_examples.png)
+<img src="results/task3_augmentation_examples.png" alt="Task 3 augmentation examples" width="700">
 
-![Task 3 normalized confusion matrices](results/task3_confusion_matrices.png)
+<img src="results/task3_confusion_matrices.png" alt="Task 3 normalized confusion matrices" width="700">
 
 ### Task 4 — Hybrid CNN + MLP
 
 The hybrid model has parallel branches: a CNN extracts local spatial features, while an average-pooled MLP branch preserves coarse global image layout. Their 128-dimensional representations are concatenated and passed to a classifier. It reaches 78.68% test accuracy with 726,458 parameters. In the recorded run, this is close to the naturally augmented CNN’s 78.34%, with fewer parameters but longer CPU training time per epoch.
 
-![Task 4 hybrid architecture](results/task4_architecture_diagram.png)
+<img src="results/task4_architecture_diagram.png" alt="Task 4 hybrid architecture" width="700">
 
-![Task 4 model comparison](results/task4_comparison.png)
+<img src="results/task4_comparison.png" alt="Task 4 model comparison" width="700">
 
 ## Repository contents
 
