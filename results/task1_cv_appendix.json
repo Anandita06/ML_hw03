@@ -1,0 +1,123 @@
+{
+  "mlp": [
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          256,
+          128
+        ]
+      },
+      "lr": 0.001,
+      "cv_val_acc_mean": 0.505319946403184,
+      "cv_val_acc_std": 0.0046419236399830545,
+      "avg_epoch_time_s": 13.865326205889383,
+      "num_params": 820874,
+      "static_mem_mb": 3.131
+    },
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          512,
+          256
+        ]
+      },
+      "lr": 0.001,
+      "cv_val_acc_mean": 0.5091600652086322,
+      "cv_val_acc_std": 0.007748252597550862,
+      "avg_epoch_time_s": 15.436604887247086,
+      "num_params": 1707274,
+      "static_mem_mb": 6.513
+    },
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          512,
+          256
+        ]
+      },
+      "lr": 0.0003,
+      "cv_val_acc_mean": 0.5245198468165523,
+      "cv_val_acc_std": 0.007140769879544263,
+      "avg_epoch_time_s": 15.3532674908638,
+      "num_params": 1707274,
+      "static_mem_mb": 6.513
+    },
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          1024,
+          512,
+          256
+        ]
+      },
+      "lr": 0.001,
+      "cv_val_acc_mean": 0.5139801068133204,
+      "cv_val_acc_std": 0.003781501714898711,
+      "avg_epoch_time_s": 21.340278377135594,
+      "num_params": 3805450,
+      "static_mem_mb": 14.517
+    }
+  ],
+  "cnn": [
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 16,
+        "kernel_size": 3,
+        "fc_dim": 128
+      },
+      "lr": 0.001,
+      "cv_val_acc_mean": 0.6977600013582351,
+      "cv_val_acc_std": 0.0014214869925113502,
+      "avg_epoch_time_s": 22.313701142867405,
+      "num_params": 156074,
+      "static_mem_mb": 0.595
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 32,
+        "kernel_size": 3,
+        "fc_dim": 256
+      },
+      "lr": 0.001,
+      "cv_val_acc_mean": 0.7284202533878039,
+      "cv_val_acc_std": 0.00954095870773742,
+      "avg_epoch_time_s": 27.595976571242016,
+      "num_params": 620362,
+      "static_mem_mb": 2.366
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 32,
+        "kernel_size": 5,
+        "fc_dim": 256
+      },
+      "lr": 0.001,
+      "cv_val_acc_mean": 0.7171000201740836,
+      "cv_val_acc_std": 0.005605792129335546,
+      "avg_epoch_time_s": 45.675152679284416,
+      "num_params": 785738,
+      "static_mem_mb": 2.997
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 64,
+        "kernel_size": 3,
+        "fc_dim": 256
+      },
+      "lr": 0.0005,
+      "cv_val_acc_mean": 0.7450400229964919,
+      "cv_val_acc_std": 0.0018095700488079776,
+      "avg_epoch_time_s": 49.63762773076693,
+      "num_params": 1422218,
+      "static_mem_mb": 5.425
+    }
+  ]
+}
