@@ -105,7 +105,7 @@ Use Python with `pip`. From the project directory, create and activate a virtual
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install torch torchvision numpy scikit-learn matplotlib
+python -m pip install -r requirements.txt
 ```
 
 PyTorch uses CUDA automatically when it is available; otherwise the scripts run on CPU. The reported results were produced on CPU with PyTorch 2.15.0 (8 threads).
