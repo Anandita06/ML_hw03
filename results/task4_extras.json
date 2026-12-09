@@ -1,0 +1,128 @@
+{
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "cpu_threads": 8,
+  "test_acc": {
+    "MLP (Task 1)": 0.5389,
+    "CNN (Task 3, aug)": 0.7834,
+    "Hybrid (Task 4)": 0.7868
+  },
+  "params": {
+    "MLP (Task 1)": 1707274,
+    "CNN (Task 3, aug)": 1422218,
+    "Hybrid (Task 4)": 726458
+  },
+  "static_weight_mb": {
+    "MLP (Task 1)": 6.512733459472656,
+    "CNN (Task 3, aug)": 5.425331115722656,
+    "Hybrid (Task 4)": 2.7712173461914062
+  },
+  "forward_flops_per_image": {
+    "MLP (Task 1)": 3412992,
+    "CNN (Task 3, aug)": 81138688,
+    "Hybrid (Task 4)": 40929792
+  },
+  "training_memory_batch128": {
+    "MLP (Task 1)": {
+      "weights_mb": 6.512733459472656,
+      "gradients_mb": 6.512733459472656,
+      "adam_moments_mb": 13.025466918945312,
+      "activations_saved_for_backward_mb": 1.8808631896972656,
+      "total_training_state_mb": 27.93179702758789
+    },
+    "CNN (Task 3, aug)": {
+      "weights_mb": 5.425331115722656,
+      "gradients_mb": 5.425331115722656,
+      "adam_moments_mb": 10.850662231445312,
+      "activations_saved_for_backward_mb": 99.63086318969727,
+      "total_training_state_mb": 121.33218765258789
+    },
+    "Hybrid (Task 4)": {
+      "weights_mb": 2.7712173461914062,
+      "gradients_mb": 2.7712173461914062,
+      "adam_moments_mb": 5.5424346923828125,
+      "activations_saved_for_backward_mb": 73.56836318969727,
+      "total_training_state_mb": 84.65323257446289
+    }
+  },
+  "denormal_weights": {
+    "MLP (Task 1)": {
+      "denormal_weights": 0,
+      "total_weights": 1707274,
+      "pct": 0.0
+    },
+    "CNN (Task 3, aug)": {
+      "denormal_weights": 0,
+      "total_weights": 1422218,
+      "pct": 0.0
+    },
+    "Hybrid (Task 4)": {
+      "denormal_weights": 77485,
+      "total_weights": 726458,
+      "pct": 10.666136239121876
+    }
+  },
+  "compute_only_timing_batch128": {
+    "MLP (Task 1)": {
+      "median_ms_per_batch": 7.108450052328408,
+      "iqr_ms": [
+        6.707324995659292,
+        7.6507749618031085
+      ],
+      "compute_only_s_per_epoch": 2.7794039704604074
+    },
+    "CNN (Task 3, aug)": {
+      "median_ms_per_batch": 165.88260000571609,
+      "iqr_ms": [
+        163.0909999657888,
+        170.0291000015568
+      ],
+      "compute_only_s_per_epoch": 64.86009660223499
+    },
+    "Hybrid (Task 4)": {
+      "median_ms_per_batch": 153.13499997137114,
+      "iqr_ms": [
+        148.01857501151972,
+        163.89567498117685
+      ],
+      "compute_only_s_per_epoch": 59.87578498880612
+    }
+  },
+  "compute_only_timing_batch128_flush_denormal": {
+    "MLP (Task 1)": {
+      "median_ms_per_batch": 7.153499987907708,
+      "iqr_ms": [
+        6.824400014011189,
+        7.566500018583611
+      ],
+      "compute_only_s_per_epoch": 2.7970184952719137
+    },
+    "CNN (Task 3, aug)": {
+      "median_ms_per_batch": 168.391450017225,
+      "iqr_ms": [
+        165.1781500549987,
+        171.08254999038763
+      ],
+      "compute_only_s_per_epoch": 65.84105695673497
+    },
+    "Hybrid (Task 4)": {
+      "median_ms_per_batch": 99.03459995985031,
+      "iqr_ms": [
+        95.81385005731136,
+        103.21970001677983
+      ],
+      "compute_only_s_per_epoch": 38.72252858430147
+    }
+  },
+  "data_loading": {
+    "no augmentation (Task 1)": {
+      "s_per_50k_epoch": 5.409351499984041
+    },
+    "Task 4 augmentation": {
+      "s_per_50k_epoch": 10.7815885002492
+    },
+    "Task 3 natural augmentation": {
+      "s_per_50k_epoch": 18.08671550010331
+    }
+  }
+}

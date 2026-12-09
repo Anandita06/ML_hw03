@@ -1,0 +1,198 @@
+{
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "cpu_threads": 8,
+  "saved_model_test_acc": {
+    "MLP": 0.5389,
+    "CNN": 0.7683
+  },
+  "params": {
+    "MLP": 1707274,
+    "CNN": 1422218
+  },
+  "forward_flops_per_image": {
+    "MLP": 3412992,
+    "CNN": 81138688
+  },
+  "training_memory_batch128": {
+    "MLP": {
+      "weights_mb": 6.512733459472656,
+      "gradients_mb": 6.512733459472656,
+      "adam_moments_mb": 13.025466918945312,
+      "activations_saved_for_backward_mb": 1.8808631896972656,
+      "total_training_state_mb": 27.93179702758789
+    },
+    "CNN": {
+      "weights_mb": 5.425331115722656,
+      "gradients_mb": 5.425331115722656,
+      "adam_moments_mb": 10.850662231445312,
+      "activations_saved_for_backward_mb": 99.63086318969727,
+      "total_training_state_mb": 121.33218765258789
+    }
+  },
+  "compute_only_timing_batch128": {
+    "MLP": {
+      "median_ms_per_batch": 15.787600015755743,
+      "iqr_ms": [
+        13.869525020709261,
+        19.114700000500306
+      ],
+      "compute_only_s_per_epoch": 6.172951606160495
+    },
+    "CNN": {
+      "median_ms_per_batch": 360.87299999780953,
+      "iqr_ms": [
+        339.8682749539148,
+        381.8531750002876
+      ],
+      "compute_only_s_per_epoch": 141.10134299914353
+    }
+  },
+  "cv_with_sample_sd": [
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          256,
+          128
+        ]
+      },
+      "lr": 0.001,
+      "cv_mean_pct": 50.5319946403184,
+      "cv_sd_pop_pct": 0.46419236399830544,
+      "cv_sd_sample_pct": 0.5685172171460622
+    },
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          512,
+          256
+        ]
+      },
+      "lr": 0.001,
+      "cv_mean_pct": 50.91600652086322,
+      "cv_sd_pop_pct": 0.7748252597550862,
+      "cv_sd_sample_pct": 0.9489632631096976
+    },
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          512,
+          256
+        ]
+      },
+      "lr": 0.0003,
+      "cv_mean_pct": 52.451984681655226,
+      "cv_sd_pop_pct": 0.7140769879544263,
+      "cv_sd_sample_pct": 0.8745621287759371
+    },
+    {
+      "model": "MLP",
+      "arch": {
+        "hidden_dims": [
+          1024,
+          512,
+          256
+        ]
+      },
+      "lr": 0.001,
+      "cv_mean_pct": 51.39801068133204,
+      "cv_sd_pop_pct": 0.3781501714898711,
+      "cv_sd_sample_pct": 0.4631374831480695
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 16,
+        "kernel_size": 3,
+        "fc_dim": 128
+      },
+      "lr": 0.001,
+      "cv_mean_pct": 69.77600013582351,
+      "cv_sd_pop_pct": 0.14214869925113502,
+      "cv_sd_sample_pct": 0.174095890382813
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 32,
+        "kernel_size": 3,
+        "fc_dim": 256
+      },
+      "lr": 0.001,
+      "cv_mean_pct": 72.84202533878039,
+      "cv_sd_pop_pct": 0.9540958707737419,
+      "cv_sd_sample_pct": 1.1685240245460327
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 32,
+        "kernel_size": 5,
+        "fc_dim": 256
+      },
+      "lr": 0.001,
+      "cv_mean_pct": 71.71000201740836,
+      "cv_sd_pop_pct": 0.5605792129335546,
+      "cv_sd_sample_pct": 0.6865665160491045
+    },
+    {
+      "model": "CNN",
+      "arch": {
+        "base_channels": 64,
+        "kernel_size": 3,
+        "fc_dim": 256
+      },
+      "lr": 0.0005,
+      "cv_mean_pct": 74.50400229964919,
+      "cv_sd_pop_pct": 0.18095700488079774,
+      "cv_sd_sample_pct": 0.22162616367013976
+    }
+  ],
+  "feature_map_example": {
+    "test_index": 13,
+    "filters_shown": [
+      44,
+      42,
+      28,
+      56,
+      47,
+      22,
+      46,
+      38
+    ]
+  },
+  "shift_robustness": {
+    "shifts_px": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "accuracy": {
+      "MLP": [
+        0.5389,
+        0.51705,
+        0.480275,
+        0.44035,
+        0.39915,
+        0.3158,
+        0.254625
+      ],
+      "CNN": [
+        0.7683,
+        0.761375,
+        0.7325250000000001,
+        0.6992,
+        0.65005,
+        0.52695,
+        0.42535
+      ]
+    }
+  }
+}
